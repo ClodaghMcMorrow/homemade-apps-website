@@ -689,3 +689,13 @@ html[dir="rtl"] .faq summary { flex-direction: row-reverse; }
   .hero .promise-chips { justify-content: flex-start; }
   .device-showcase { flex: 0 0 auto; margin: 0; width: 252px; }
 }
+
+/* ── Limited-time free banner (added by promo.js) ── */
+.promo-banner {
+  margin: 0;
+  padding: 10px 20px;
+  background: #A8521A;
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+}
