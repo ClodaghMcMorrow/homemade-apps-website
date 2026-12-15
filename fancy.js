@@ -78,7 +78,7 @@
 
     // Preview: the App Store screenshots, side by side with the same small
     // gaps as on the store so the ones drawn across two frames still line up.
-    const SHOTS = { stories: 10, drawings: 8, breathing: 7, charades: 10, clues: 9 };
+    const SHOTS = { stories: 10, drawings: 8, breathing: 7, charades: 10, clues: 10 };
     const preview = document.getElementById('previewSheet');
     const strip = document.getElementById('previewStrip');
     const prevBtn = document.getElementById('previewPrev');
