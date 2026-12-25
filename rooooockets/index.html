@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rooooockets! – a fast, colourful rocket arena shooter</title>
+  <meta name="description" content="A fast, colourful first-person arena shooter about rockets. Eleven games, sixteen heroes and up to 16 players, online with friends or alone against bots. Coming soon on Steam." />
+  <meta name="theme-color" content="#1f1140" />
+  <link rel="canonical" href="https://homemade-apps.com/rooooockets/" />
+  <meta property="og:title"       content="Rooooockets!" />
+  <meta property="og:description" content="A fast, colourful first-person arena shooter about rockets. Coming soon on Steam." />
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://homemade-apps.com/rooooockets/" />
+  <meta property="og:image"       content="https://homemade-apps.com/rooooockets/img/share.jpg" />
+  <meta property="og:image:width"  content="1232" />
+  <meta property="og:image:height" content="706" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="img/icon.png" type="image/png" />
+  <link rel="preload" href="oxanium-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css?v=1" />
+</head>
+<body>
+
+  <nav class="top" aria-label="Page sections">
+    <a href="#arenas">Arenas</a>
+    <a href="#games">Games</a>
+    <a href="#heroes">Heroes</a>
+    <a href="#screenshots">Screenshots</a>
+  </nav>
+
+  <main>
+
+    <header class="hero">
+      <picture>
+        <source media="(max-width: 760px)" srcset="img/hero-small.webp" />
+        <img class="hero-art" src="img/hero.webp" width="2560" height="828" alt="Two teams of heroes, red on the left and blue on the right, aim their rocket launchers at each other across a steel arena in the clouds." />
+      </picture>
+      <div class="hero-copy">
+        <h1><img src="img/logo.webp" width="1280" height="145" alt="Rooooockets!" /></h1>
+        <p class="lead">A fast, colourful first-person arena shooter about rockets.</p>
+        <!-- When the Steam page is public, replace this line with:
+             <a class="steam" href="https://store.steampowered.com/app/5586320/">Wishlist on Steam</a>
+             and do the same at the bottom of the page. -->
+        <p class="steam">Coming soon on Steam</p>
+        <p class="small">For Windows and Mac. Online with friends, or alone against bots.</p>
+      </div>
+    </header>
+
+    <section class="band intro">
+      <div class="intro-copy">
+        <h2>Rockets are your weapon and your way to fly</h2>
+        <p class="lead">Fire one at your feet, sail over the arena, hit somebody in mid-air, and land running.</p>
+        <dl class="moves">
+          <div><dt>Rocket launcher</dt><dd>Knock rivals into the air, or launch yourself.</dd></div>
+          <div><dt>Railgun</dt><dd>One charged shot, one perfect line. Make it count.</dd></div>
+          <div><dt>Rocket jumps, jump pads and jetpacks</dt><dd>The floor is only where you start.</dd></div>
+          <div><dt>Power-ups</dt><dd>Armor, invisibility, a burst of ten rockets and more.</dd></div>
+        </dl>
+      </div>
+      <img class="intro-art" src="img/screens/09.webp" width="1920" height="1080" loading="lazy" alt="Two players high above the Steel Arena fire rockets at each other in mid-air at sunset." />
+    </section>
+
+    <section id="arenas" aria-labelledby="arenas-title">
+      <h2 class="band-title" id="arenas-title">Three arenas above the clouds</h2>
+      <div class="arenas">
+        <figure>
+          <img src="img/arena-steel.webp" width="1280" height="720" loading="lazy" alt="A rocket explodes under a bull-headed hero on the walls of the Steel Arena." />
+          <figcaption><h3>Steel Arena</h3><p>A metal fortress above the clouds at sunset.</p></figcaption>
+        </figure>
+        <figure>
+          <img src="img/arena-sand.webp" width="1280" height="720" loading="lazy" alt="The Lion leaps past a palm tree inside the stone walls of Sand." />
+          <figcaption><h3>Sand</h3><p>A desert stronghold in the shadow of the pyramids.</p></figcaption>
+        </figure>
+        <figure>
+          <img src="img/arena-earth.webp" width="1280" height="720" loading="lazy" alt="A hero flies over the green floor and pink tree of Earth as the sun goes down." />
+          <figcaption><h3>Earth</h3><p>A walled garden of iron trees in the evening light.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band games" id="games" aria-labelledby="games-title">
+      <h2 id="games-title">Eleven games, and a Party that plays them all</h2>
+      <ul>
+        <li><img src="img/games/deathmatch.webp" width="800" height="450" loading="lazy" alt="" /><h3>Deathmatch</h3><p>Everybody against everybody, with more flying.</p></li>
+        <li><img src="img/games/flag.webp" width="800" height="450" loading="lazy" alt="" /><h3>Capture the flag</h3><p>Red against Blue. Take their flag home to yours.</p></li>
+        <li><img src="img/games/cowboys.webp" width="800" height="450" loading="lazy" alt="" /><h3>Cowboys</h3><p>Stand back to back, wait three seconds, turn and fire.</p></li>
+        <li><img src="img/games/parkour.webp" width="800" height="450" loading="lazy" alt="" /><h3>Parkour</h3><p>Race over courses in the clouds, and shoot your rivals off them.</p></li>
+        <li><img src="img/games/bye-bye.webp" width="800" height="450" loading="lazy" alt="" /><h3>Bye Bye Fly Fly</h3><p>Knock everybody off a platform that keeps shrinking.</p></li>
+        <li><img src="img/games/le-lapin.webp" width="800" height="450" loading="lazy" alt="" /><h3>Le Lapin</h3><p>One player is a big white rabbit. Everybody else is hunting.</p></li>
+        <li><img src="img/games/les-lapins.webp" width="800" height="450" loading="lazy" alt="" /><h3>Les Lapins</h3><p>Ten seconds to run as far as you can from a gallery of railguns.</p></li>
+        <li><img src="img/games/les-pigeons.webp" width="800" height="450" loading="lazy" alt="" /><h3>Les Pigeons</h3><p>Very large pigeons, very fast. Shoot them down.</p></li>
+        <li><img src="img/games/pyramid.webp" width="800" height="450" loading="lazy" alt="" /><h3>Pyramid</h3><p>Race to the top while rockets come down.</p></li>
+        <li><img src="img/games/colosseum.webp" width="800" height="450" loading="lazy" alt="" /><h3>Colosseum</h3><p>No respawns, but a teammate can pick you up.</p></li>
+        <li><img src="img/games/rings.webp" width="800" height="450" loading="lazy" alt="" /><h3>Rings</h3><p>A ring appears in the air. Be the first one through it.</p></li>
+        <li><img src="img/games/party.webp" width="800" height="450" loading="lazy" alt="" /><h3>Party</h3><p>One short game after another, and everybody votes for the next.</p></li>
+      </ul>
+    </section>
+
+    <section class="band heroes" id="heroes" aria-labelledby="heroes-title">
+      <h2 id="heroes-title">Sixteen heroes</h2>
+      <p class="lead">You start with one of them and earn the others, along with their celebrations, by completing achievements in the game.</p>
+      <ul>
+        <li><span><img src="img/heroes/mech.webp" width="390" height="438" loading="lazy" alt="" /></span>R-Bot</li>
+        <li><span><img src="img/heroes/bullzor.webp" width="390" height="438" loading="lazy" alt="" /></span>Bullzor</li>
+        <li><span><img src="img/heroes/bigrock.webp" width="390" height="438" loading="lazy" alt="" /></span>Big Rock</li>
+        <li><span><img src="img/heroes/lion.webp" width="390" height="438" loading="lazy" alt="" /></span>Lion</li>
+        <li><span><img src="img/heroes/tree.webp" width="390" height="438" loading="lazy" alt="" /></span>Tree guardian</li>
+        <li><span><img src="img/heroes/wrangler.webp" width="390" height="438" loading="lazy" alt="" /></span>Jake</li>
+        <li><span><img src="img/heroes/john.webp" width="390" height="438" loading="lazy" alt="" /></span>John</li>
+        <li><span><img src="img/heroes/pandax.webp" width="390" height="438" loading="lazy" alt="" /></span>Pandax</li>
+        <li><span><img src="img/heroes/l1z4rd.webp" width="390" height="438" loading="lazy" alt="" /></span>L1z4rd</li>
+        <li><span><img src="img/heroes/jane.webp" width="390" height="438" loading="lazy" alt="" /></span>Jane</li>
+        <li><span><img src="img/heroes/xzy.webp" width="390" height="438" loading="lazy" alt="" /></span>X-Z-Y</li>
+        <li><span><img src="img/heroes/ginger.webp" width="390" height="438" loading="lazy" alt="" /></span>Sam</li>
+        <li><span><img src="img/heroes/dread.webp" width="390" height="438" loading="lazy" alt="" /></span>Dread</li>
+        <li><span><img src="img/heroes/brute.webp" width="390" height="438" loading="lazy" alt="" /></span>Brute</li>
+        <li><span><img src="img/heroes/sparky.webp" width="390" height="438" loading="lazy" alt="" /></span>Sparky</li>
+        <li><span><img src="img/heroes/greenbot.webp" width="390" height="438" loading="lazy" alt="" /></span>Green Bot</li>
+      </ul>
+    </section>
+
+    <section class="band ways" aria-labelledby="ways-title">
+      <h2 id="ways-title">Play your way</h2>
+      <dl>
+        <div><dt>Up to 16 players</dt><dd>Online or on your local network, solo or in teams.</dd></div>
+        <div><dt>Bots at three levels</dt><dd>They fill the empty seats, or play a whole match with you alone.</dd></div>
+        <div><dt>Ranked</dt><dd>1 vs 1, or 2 vs 2 with a friend. 3 vs 3 and 4 vs 4 are coming soon.</dd></div>
+        <div><dt>Training</dt><dd>A tutorial, a testing arena and 14 advanced tutorials with medals and leaderboards.</dd></div>
+        <div><dt>Replays</dt><dd>Watch your matches again and film them with the Director camera.</dd></div>
+      </dl>
+    </section>
+
+    <section class="shots" id="screenshots" aria-labelledby="shots-title">
+      <h2 class="band-title" id="shots-title">Screenshots</h2>
+      <div class="shots-grid">
+        <a href="img/screens/01.webp"><img src="img/screens/01-small.webp" width="800" height="450" loading="lazy" alt="A rocket blast throws a hero into the air on the Steel Arena" /></a>
+        <a href="img/screens/02.webp"><img src="img/screens/02-small.webp" width="800" height="450" loading="lazy" alt="A double kill seen through the railgun's scope" /></a>
+        <a href="img/screens/03.webp"><img src="img/screens/03-small.webp" width="800" height="450" loading="lazy" alt="A cowboy turns and fires a railgun across the clouds" /></a>
+        <a href="img/screens/04.webp"><img src="img/screens/04-small.webp" width="800" height="450" loading="lazy" alt="A giant pigeon flies over a player on a platform" /></a>
+        <a href="img/screens/05.webp"><img src="img/screens/05-small.webp" width="800" height="450" loading="lazy" alt="A large explosion next to the pink tree on Earth" /></a>
+        <a href="img/screens/06.webp"><img src="img/screens/06-small.webp" width="800" height="450" loading="lazy" alt="Bullzor scores a double kill in mid-air" /></a>
+        <a href="img/screens/07.webp"><img src="img/screens/07-small.webp" width="800" height="450" loading="lazy" alt="Brute jumps high over the Colosseum, with a pyramid behind" /></a>
+        <a href="img/screens/08.webp"><img src="img/screens/08-small.webp" width="800" height="450" loading="lazy" alt="Three players fight on a round platform under a ringed planet" /></a>
+        <a href="img/screens/09.webp"><img src="img/screens/09-small.webp" width="800" height="450" loading="lazy" alt="Two players duel in mid-air above the Steel Arena" /></a>
+      </div>
+    </section>
+
+    <section class="finale">
+      <h2>See you in the air</h2>
+      <p class="steam">Coming soon on Steam</p>
+    </section>
+
+  </main>
+
+  <footer class="band">
+    <p>© 2026 Homemade Apps. All rights reserved.</p>
+    <p><a href="mailto:contact@homemade-apps.com">contact@homemade-apps.com</a></p>
+    <p>A game by <a href="../index.html">Homemade Apps</a></p>
+    <p>Steam is a trademark of Valve Corporation.</p>
+  </footer>
+
+  <dialog id="viewer" aria-label="Screenshot">
+    <img id="viewerImage" alt="" />
+    <div class="viewer-bar">
+      <button type="button" id="viewerPrev">Previous</button>
+      <button type="button" id="viewerNext">Next</button>
+      <button type="button" id="viewerClose">Close</button>
+    </div>
+  </dialog>
+
+  <script>
+    // Opens the screenshots over the page. Without it, the links open the pictures themselves.
+    {
+      const links = [...document.querySelectorAll('.shots-grid a')];
+      const viewer = document.getElementById('viewer');
+      const image = document.getElementById('viewerImage');
+      let at = 0;
+      const show = i => {
+        at = (i + links.length) % links.length;
+        image.src = links[at].href;
+        image.alt = links[at].querySelector('img').alt;
+      };
+      links.forEach((link, i) => link.addEventListener('click', e => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        show(i);
+        viewer.showModal();
+      }));
+      document.getElementById('viewerPrev').addEventListener('click', () => show(at - 1));
+      document.getElementById('viewerNext').addEventListener('click', () => show(at + 1));
+      document.getElementById('viewerClose').addEventListener('click', () => viewer.close());
+      viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close(); });
+      viewer.addEventListener('keydown', e => {
+        if (e.key === 'ArrowLeft') show(at - 1);
+        if (e.key === 'ArrowRight') show(at + 1);
+      });
+    }
+  </script>
+
+</body>
+</html>

@@ -510,3 +510,6 @@ html[dir="rtl"] .promise-list li:hover h3 { translate: -6px 0; }
   .app-sheet .btn-preview, .btn-preview::after { animation: none; }
   .app-hotspot::before { box-shadow: 0 0 0 2px rgba(255,255,255,.8); }
 }
+
+/* ── The one small link to the Steam game ── */
+.site-footer .footer-game { flex-basis: 100%; font-size: .8rem; text-align: center; }

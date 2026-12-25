@@ -200,6 +200,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': 'Make a donation',
     'donate.note': 'Secure checkout by Stripe. Pay by card, Apple Pay or Google Pay — no account needed. Prefer not to? Buying an app, leaving a review or telling a friend helps just as much.',
     'footer.donate': 'Support the project',
+    'footer.rockets': 'Steam game “Rooooockets!”',
 
     'app.back': '← All apps',
     'app.help_h2': 'Need help?',
@@ -503,6 +504,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': 'Faire un don',
     'donate.note': 'Paiement sécurisé par Stripe. Réglez par carte, Apple Pay ou Google Pay — sans créer de compte. Vous préférez autrement ? Acheter une appli, laisser un avis ou en parler à un ami aide tout autant.',
     'footer.donate': 'Soutenir le projet',
+    'footer.rockets': 'Jeu Steam « Rooooockets! »',
 
     'app.back': '← Toutes les applis',
     'app.help_h2': 'Besoin d\'aide ?',
@@ -813,6 +815,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': 'Jetzt spenden',
     'donate.note': 'Sichere Zahlung über Stripe. Per Karte, Apple Pay oder Google Pay — ganz ohne Konto. Lieber nicht? Eine App kaufen, eine Bewertung hinterlassen oder Freunden davon erzählen hilft genauso.',
     'footer.donate': 'Projekt unterstützen',
+    'footer.rockets': 'Steam-Spiel „Rooooockets!“',
 
     'app.back': '← Alle Apps',
     'app.help_h2': 'Braucht ihr Hilfe?',
@@ -1050,6 +1053,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': 'Hacer una donación',
     'donate.note': 'Pago seguro con Stripe. Paga con tarjeta, Apple Pay o Google Pay — sin necesidad de cuenta. ¿Prefieres otra cosa? Comprar una app, dejar una reseña o contárselo a un amigo ayuda igual.',
     'footer.donate': 'Apoya el proyecto',
+    'footer.rockets': 'Juego de Steam «Rooooockets!»',
 
     'app.back': '← Todas las apps',
     'app.help_h2': '¿Necesitas ayuda?',
@@ -1287,6 +1291,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': 'Fai una donazione',
     'donate.note': 'Pagamento sicuro con Stripe. Paga con carta, Apple Pay o Google Pay — senza creare un account. Preferisci altro? Acquistare un\'app, lasciare una recensione o parlarne a un amico aiuta altrettanto.',
     'footer.donate': 'Sostieni il progetto',
+    'footer.rockets': 'Gioco Steam “Rooooockets!”',
 
     'app.back': '← Tutte le app',
     'app.help_h2': 'Serve aiuto?',
@@ -1524,6 +1529,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': 'Fazer uma doação',
     'donate.note': 'Pagamento seguro pela Stripe. Pague com cartão, Apple Pay ou Google Pay — sem precisar de conta. Prefere não doar? Comprar um app, deixar uma avaliação ou contar a um amigo ajuda tanto quanto.',
     'footer.donate': 'Apoie o projeto',
+    'footer.rockets': 'Jogo Steam “Rooooockets!”',
 
     'app.back': '← Todos os apps',
     'app.help_h2': 'Precisa de ajuda?',
@@ -1761,6 +1767,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': '立即捐助',
     'donate.note': '由 Stripe 提供安全支付。支持银行卡、Apple Pay 或 Google Pay，无需注册账户。不想捐助？购买应用、留下评价或推荐给朋友，同样是很大的帮助。',
     'footer.donate': '支持项目',
+    'footer.rockets': 'Steam 游戏《Rooooockets!》',
 
     'app.back': '← 所有应用',
     'app.help_h2': '需要帮助吗？',
@@ -1998,6 +2005,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': '寄付する',
     'donate.note': 'Stripe による安全な決済です。カード、Apple Pay、Google Pay でお支払いいただけ、アカウントは不要です。寄付以外でも、アプリのご購入やレビュー、お友達へのご紹介が同じくらい力になります。',
     'footer.donate': 'プロジェクトを応援',
+    'footer.rockets': 'Steamゲーム「Rooooockets!」',
 
     'app.back': '← すべてのアプリ',
     'app.help_h2': 'お困りですか？',
@@ -2235,6 +2243,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': '후원하기',
     'donate.note': 'Stripe의 안전한 결제입니다. 카드, Apple Pay, Google Pay로 결제할 수 있고 계정은 필요 없어요. 후원이 부담스러우시다면, 앱 구매나 리뷰, 친구에게 알리기도 똑같이 큰 힘이 됩니다.',
     'footer.donate': '프로젝트 후원',
+    'footer.rockets': 'Steam 게임 ‘Rooooockets!’',
 
     'app.back': '← 모든 앱',
     'app.help_h2': '도움이 필요하신가요?',
@@ -2472,6 +2481,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': 'दान करें',
     'donate.note': 'Stripe द्वारा सुरक्षित भुगतान। कार्ड, Apple Pay या Google Pay से भुगतान करें — किसी अकाउंट की ज़रूरत नहीं। दान नहीं करना चाहते? कोई ऐप खरीदना, रिव्यू देना या किसी दोस्त को बताना भी उतनी ही मदद करता है।',
     'footer.donate': 'प्रोजेक्ट का समर्थन करें',
+    'footer.rockets': 'Steam गेम “Rooooockets!”',
 
     'app.back': '← सभी ऐप्स',
     'app.help_h2': 'मदद चाहिए?',
@@ -2709,6 +2719,7 @@ window.HA_TRANSLATIONS = {
     'donate.cta': 'تبرّع الآن',
     'donate.note': 'دفع آمن عبر Stripe. ادفع بالبطاقة أو Apple Pay أو Google Pay — من دون أي حساب. تفضّل طريقة أخرى؟ شراء تطبيق أو ترك تقييم أو إخبار صديق يساعد بالقدر نفسه.',
     'footer.donate': 'ادعم المشروع',
+    'footer.rockets': 'لعبة Steam ⁦“Rooooockets!”⁩',
 
     'app.back': '← كل التطبيقات',
     'app.help_h2': 'تحتاج مساعدة؟',
